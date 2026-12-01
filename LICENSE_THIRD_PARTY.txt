@@ -1,0 +1,9 @@
+iTMaster AI - third-party notices
+
+OpenFX SDK headers (compile-time only; not redistributed in the binary)
+  Copyright (c) 2025, OpenFX and contributors to the OpenFX project
+  Licensed under the BSD 3-Clause License:
+  https://github.com/AcademySoftwareFoundation/openfx/blob/main/LICENSE.md
+
+No AI/neural-network models, ONNX Runtime, or OpenCV are included in this version.
+The denoiser is a classical non-local-means algorithm written for this project.

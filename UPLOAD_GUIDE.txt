@@ -1,0 +1,15 @@
+Cloud build: GitHub makes the EXE for you (nothing to install on your PC)
+
+1. Make a free account at https://github.com
+2. Click "+" (top right) > New repository. Name: itmaster-ai. Click Create repository.
+3. Click the link "uploading an existing file".
+4. Drag ALL files and folders from this extracted folder into the page (including the folder
+   named .github, src, tests, installer, docs). Click "Commit changes".
+5. Click the "Actions" tab. If it asks, click the green button to enable workflows.
+6. Click "Build iTMaster AI" on the left > "Run workflow" > green "Run workflow" button.
+7. Wait 5-10 minutes. A green tick = success. Click the run, scroll to "Artifacts" at the bottom,
+   download "iTMaster_AI_Setup". Extract it: it contains iTMaster_AI_EDIUS11_Setup.exe.
+   If you see a RED cross: take a screenshot of the red error and send it to me.
+8. Run the Setup.exe, close EDIUS first, then restart EDIUS and look for "iTMaster AI" in Effects.
+
+Honest note: this cloud build has not been run yet by me. The plugin has not been tested in EDIUS 11.
